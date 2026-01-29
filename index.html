@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Background Effects</title>
+    <style>
+        /*The animation code*/
+         @keyframes google {
+            20% {
+                background-color: blue;
+            }
+
+            20% {
+                background-color: red;
+            }
+
+            30% {
+                background-color: yellow;
+            }
+            20% {
+                background-color: red;
+            }
+            20% {
+                background-color: blue;
+            }
+        }
+
+        /*The element to apply the animation to*/ p {
+            height: 400px;
+            width: 740px;
+            background-color: rgb(255, 0, 0);
+            animation-duration: 4s;
+            animation-name: google;
+            animation-iteration-count: 3;
+        }
+
+        body {
+            background-image: url(STK093_GOOGLE_E.webp);
+            background-repeat: no-repeat;
+            background-color: rgb(39, 38, 38);
+            background-position: scroll;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 45px;
+        }
+
+        #grad1 {
+            height: 400px;
+            width: 740px;
+            background: linear-gradient(to bottom left, blue, red, yellow)
+        }
+
+        div {
+            text-align: center;
+            font-size: 30px;
+        }
+        p {
+            text-align: center;
+            font-size: 45px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <h1> An photo which Google<br> can use for a login page</h1> <br><br><br><br>
+
+    <div id="grad1">
+        <br><br><br>
+        <h2>This is an example of gradient</h2>
+    </div>
+
+    <div id="anim">
+
+    </div>
+    <p id="google"><br><br><br>This is an  example of animation</p> <br><br><br><br>
+</body>
+
+</html>
